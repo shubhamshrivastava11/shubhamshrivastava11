@@ -4,11 +4,11 @@
 
 <h1>Shubham Shrivastava</h1>
 
-<p><b>Product & Program Leader · Enterprise AI, Payments & Platforms</b><br />
-<sub>Johnson & Johnson · Founder, Locus AI</sub></p>
+<p><b>Technical Program & Product Leader · Enterprise AI, Payments & Cloud Platforms</b><br />
+<sub>Johnson & Johnson</sub></p>
 
 <a href="https://github.com/shubhamshrivastava11">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=7C6CF0&center=true&vCenter=true&width=620&lines=Product+%2B+program+leadership+for+enterprise+AI;20%2B+initiatives+across+a+%2475M%2B+portfolio;Regulated+launches+in+FinTech%2C+MedTech%2C+GovTech;Building+Locus+AI%3A+memory+for+AI+agents" alt="Product and program leadership for enterprise AI; 20+ initiatives across a $75M+ portfolio; regulated launches in FinTech, MedTech, GovTech; building Locus AI" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=7C6CF0&center=true&vCenter=true&width=620&lines=Technical+programs+from+inception+to+go-live;Cloud+migration+%C2%B7+Enterprise+AI+%C2%B7+Payments;%242.4M%2B+saved+on+SAP+to+AWS;Portfolio+governance+across+a+%2475M%2B+portfolio" alt="Technical programs from inception to go-live; cloud migration, enterprise AI, payments; $2.4M+ saved on SAP to AWS; portfolio governance across a $75M+ portfolio" />
 </a>
 
 <br />
@@ -24,19 +24,18 @@
 
 ## About
 
-I lead product and program delivery for enterprise AI, payments and platform modernization, mostly in regulated environments: healthcare, banking and government. Over 8+ years I've owned products from discovery through adoption and run the programs that got them live.
+Technical program leader with 7 years across program, product and software delivery in payments, compliance and enterprise AI. I take programs from inception to go-live across engineering, operations and business teams in four regions.
 
-At **Johnson & Johnson** I work across 20+ initiatives in a $75M+ portfolio, with teams in four regions. Outside work I'm building **[Locus AI](#locus-ai)**, an organizational memory layer that people and AI agents check before they act.
+My work covers cloud migrations, AI automation, 0→1 platform builds, regulatory compliance, payment-message migrations and public-sector go-lives. I started as a software developer, so I'm comfortable in the detail on APIs and data.
 
 ## Now
 
 | Focus | Detail |
 |---|---|
-| **Role** | Product Manager II, Enterprise AI & Platforms, Johnson & Johnson |
-| **Leading** | AI, payments, data and modernization workstreams, with dependency, risk and scope tracking for leadership |
-| **Building** | Locus AI: multi-agent orchestration on shared, permission-aware memory |
-| **Research** | Decision-centric memory for AI agents (paper in progress) |
-| **Open to** | Design partners for Locus AI and teams running AI agents in production |
+| **Role** | Technical program management, AI & Platforms, Johnson & Johnson |
+| **Leading** | AI, payments, data and modernization initiatives in a $75M+ global portfolio |
+| **Governance** | Portfolio governance with Senior Directors and Senior Managers |
+| **Happy to talk about** | Cloud migrations, taking enterprise AI into production, and program governance |
 
 ## Impact
 
@@ -44,86 +43,56 @@ At **Johnson & Johnson** I work across 20+ initiatives in a $75M+ portfolio, wit
 
 | | | |
 |:---:|:---:|:---:|
-| **$2.4M+**<br /><sub>annual savings from moving SAP S/4HANA to AWS across 5 regions</sub> | **400+ hrs/month**<br /><sub>analyst time reclaimed with LLM/RAG invoice automation</sub> | **~12% → <2%**<br /><sub>invoice-extraction errors after adding guardrails and human review</sub> |
-| **~85% → ~97%**<br /><sub>regulatory filing success on $50M+ transaction volume</sub> | **~41% → ~74%**<br /><sub>D2C onboarding conversion across 5 A/B tests</sub> | **75K+ installs**<br /><sub>6-month retention ~46% → ~61%</sub> |
+| **$2.4M+**<br /><sub>annual savings from moving SAP to AWS across 5 teams</sub> | **$75M+**<br /><sub>global AI, payments, data and modernization portfolio</sub> | **400+ hrs/month**<br /><sub>analyst time reclaimed with AI invoice automation</sub> |
+| **4 → 1.6 days**<br /><sub>to resolve high-severity issues, with SLA triage</sub> | **~85% → ~97%**<br /><sub>regulatory filing success, launched in 8 weeks</sub> | **~41% → ~74%**<br /><sub>onboarding conversion through structured experiments</sub> |
 
 </div>
 
 ## Experience
 
 <details open>
-<summary><b>Johnson & Johnson</b> · Product Manager II · New Jersey · <i>Oct 2025 – Present</i></summary>
+<summary><b>Johnson & Johnson</b> · Technical Program Manager, AI & Platforms (Product Manager II) · New Jersey · <i>Oct 2025 – Present</i></summary>
 <br />
 
-Product direction and delivery across 20+ initiatives in a $75M+ GTS/GFS portfolio, with teams in North America, South America, Asia Pacific and EMEA.
-
-**Program leadership**
-
-- **SAP S/4HANA to AWS modernization:** own the roadmap, migration sequencing and rollout across five regions, delivering $2.4M+ in annual savings.
-- **Payments and platform portfolio:** coordinate GFS, AP, eMarketplace, data and integration workstreams, and give leadership one view of dependencies, risk and scope.
-
-**Product leadership**
-
-- **Invoice automation:** led product work across LLM, RAG and NLP workflows. Reclaimed 400+ analyst hours a month and cut extraction errors from ~12% to under 2%.
-- **MedTech data platform:** set the vision and OKRs, ran discovery and redesigned supplier journeys, reducing onboarding friction by ~25%.
-- **Operational intelligence:** built Python and Power BI reporting on SAP/AP workflows to surface stuck invoices and exception patterns.
+- **Portfolio:** own the roadmap and delivery of AI, payments, data and modernization initiatives in a $75M+ global portfolio, driving portfolio governance with Senior Directors and Senior Managers.
+- **SAP-to-AWS modernization:** directed the move to API-driven payment services across 5 teams, phasing the rollout by region to cut migration risk and delivering $2.4M+ in annual savings.
+- **AI invoice automation:** led an LLM, RAG and human-in-the-loop program from technical requirements to production across regions, reclaiming 400+ analyst hours a month.
 
 </details>
 
 <details>
-<summary><b>Locus AI</b> · Founder · New York · <i>May 2026 – Present</i></summary>
+<summary><b>Deloitte</b> · Program / Product Manager (Contract) · Remote · <i>Apr 2025 – Oct 2025</i></summary>
 <br />
 
-An MCP-native organizational memory layer with 20+ workplace connectors. It keeps decisions, rationale, ownership and source evidence, scoped to what each person or agent is allowed to see.
-
-- Set the vision, roadmap and go-to-market, and led a distributed 15+ person team through the build.
-- Ran discovery with 30+ customer interviews and a 40+ user pilot cohort. B2B pilots are in progress.
-- Led the access model: memory scoped by organization, team, project, user and agent.
-- Shaped the AI architecture on Claude, including citations, evals and hallucination guardrails.
-- Designed how multiple agents share that memory, with human approval before a decision is recorded.
+- Led a 25-person team through UAT and go-live of the Maryland State Department of Education's scholarship portal.
+- Cut high-severity resolution time from 4 days to 1.6 days with severity-based SLA triage.
+- Cleaned up the delivery backlog with AI-assisted clustering, removing duplicate work to speed up delivery.
 
 </details>
 
 <details>
-<summary><b>Deloitte</b> · Product Manager (Contract) · Remote · <i>Apr 2025 – Oct 2025</i></summary>
+<summary><b>Cygnus Compliance</b> · Program / Product Manager (Contract) · New York · <i>Jan 2025 – Mar 2025</i></summary>
 <br />
 
-Led delivery of the Maryland State Department of Education (MSDE) Scholarship Portal, a statewide compliance and financial-aid platform used by 15+ public-sector agencies.
-
-- Ran UAT and go-live readiness across six modules and worked through 50+ priority defects before launch.
-- Introduced severity-based SLA triage, cutting resolution time for high-severity issues by more than half.
-- Reworked a 1,200+ item backlog with AI-assisted clustering, removing roughly a third as duplicates.
+- Launched a 0→1 AML/KYC platform for a global bank's US operations in 8 weeks, raising regulatory filing success from ~85% to ~97%.
+- Led SWIFT MT-to-MX (ISO 20022) migration planning with data engineering, including PII masking.
 
 </details>
 
 <details>
-<summary><b>Cygnus Compliance</b> · Product Manager (Contract) · New York · <i>Jan 2025 – Mar 2025</i></summary>
+<summary><b>Digital iTechnology</b> · Program / Product Manager (Contract) · Austin, TX · <i>Mar 2024 – Dec 2024</i></summary>
 <br />
 
-Delivered a 0→1 AML/KYC compliance platform for a Tier-1 global bank's US correspondent-banking operation within an eight-week regulatory deadline.
-
-- Launched a compliance engine covering ISO 20022, KYC/AML screening, sanctions monitoring and reporting. Filing success rose from ~85% to ~97% across $50M+ in volume.
-- Led requirements and release sequencing for the SWIFT MT-to-MX (ISO 20022) migration.
-- Partnered on Python-based AML classification and PII anonymization to reduce false-positive review effort.
+- Lifted onboarding conversion from ~41% to ~74% on a D2C app with 75K+ installs, through a structured experimentation program.
 
 </details>
 
 <details>
-<summary><b>Digital iTechnology</b> · Product Manager (Contract) · Austin, TX · <i>Mar 2024 – Dec 2024</i></summary>
+<summary><b>Earlier roles</b> · Openlogix · Worldsoft Technologies · <i>2018 – 2023</i></summary>
 <br />
 
-- Helped scale a D2C mobile platform to 75K+ installs. Funnel analysis and five A/B tests at 95% confidence lifted onboarding conversion from ~41% to ~74%.
-- Improved six-month retention from ~46% to ~61% through activation, lifecycle and usability changes.
-
-</details>
-
-<details>
-<summary><b>Earlier roles</b> · Openlogix · Oakland University · Worldsoft Technologies · <i>2018 – 2023</i></summary>
-<br />
-
-- **Openlogix (a K2 Company), PM Intern, 2023:** 0→1 digital-banking and robo-advisory MVP supporting $2.5M in managed assets.
-- **Oakland University, Product Manager, 2022–2023:** FERPA-compliant financial-aid self-service portal. Self-service adoption rose ~45%.
-- **Worldsoft Technologies, Product Manager, 2018–2021:** KYC/onboarding, payment-gateway and REST API requirements for a digital-banking platform with 30K+ customers. Merchant integrations contributed to an ~18% increase in merchant revenue.
+- **Openlogix (a K2 Company), Program / Product Management Intern, 2023:** built Salesforce and MuleSoft integration workflows and supported the launch of a 0→1 digital-banking MVP.
+- **Worldsoft Technologies, Software Developer, then Program / Product Manager, 2018–2021:** built REST API and payment-gateway integrations, then moved into delivery for KYC/onboarding releases. Managed third-party vendors on scope, timelines and releases, and streamlined merchant workflows, contributing to ~18% merchant revenue growth.
 
 </details>
 
@@ -131,11 +100,16 @@ Delivered a 0→1 AML/KYC compliance platform for a Tier-1 global bank's US corr
 
 ### Locus AI
 
+**Program / Product Lead**
+
 > LLMs reason, RAG retrieves, agents execute. **Locus AI remembers.**
 
 Teams make decisions in Slack threads, tickets and docs, then lose them. Locus AI captures those decisions as structured records, so an agent or a new teammate can check what was already decided, by whom and why.
 
 2nd place, AI PM Accelerator Cohort 9 · [locusaiapp.com](https://locusaiapp.com)
+
+- Led engineering, AI/data and UI/UX workstreams for a decision-memory platform piloted with 40+ users.
+- Shipped workplace integrations, core platform capabilities and Decision Guard, a pre-action check for AI agents.
 
 ```mermaid
 flowchart LR
@@ -158,23 +132,21 @@ flowchart LR
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/Program_Delivery-4338CA?style=flat-square" alt="Program Delivery" />
+<img src="https://img.shields.io/badge/Portfolio_Governance-4338CA?style=flat-square" alt="Portfolio Governance" />
+<img src="https://img.shields.io/badge/Dependencies_%26_Risk-4338CA?style=flat-square" alt="Dependencies & Risk" />
+<img src="https://img.shields.io/badge/UAT_%26_Go--live-4338CA?style=flat-square" alt="UAT & Go-live" />
+<img src="https://img.shields.io/badge/Vendor_Management-4338CA?style=flat-square" alt="Vendor Management" />
 <img src="https://img.shields.io/badge/LLMs-6D5AE6?style=flat-square" alt="LLMs" />
 <img src="https://img.shields.io/badge/RAG-6D5AE6?style=flat-square" alt="RAG" />
-<img src="https://img.shields.io/badge/AI_Agents-6D5AE6?style=flat-square" alt="AI Agents" />
 <img src="https://img.shields.io/badge/MCP-6D5AE6?style=flat-square" alt="MCP" />
-<img src="https://img.shields.io/badge/AI_Evals-6D5AE6?style=flat-square" alt="AI Evals" />
-<img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+<img src="https://img.shields.io/badge/REST_APIs-6D5AE6?style=flat-square" alt="REST APIs" />
+<img src="https://img.shields.io/badge/ISO_20022-6D5AE6?style=flat-square" alt="ISO 20022" />
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
 <img src="https://img.shields.io/badge/SAP_S%2F4HANA-0FAAFF?style=flat-square&logo=sap&logoColor=white" alt="SAP S/4HANA" />
 <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/MuleSoft-00A0DF?style=flat-square&logo=mulesoft&logoColor=white" alt="MuleSoft" />
 <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
 
 </div>
 
@@ -182,24 +154,24 @@ flowchart LR
 <summary><b>Full skill list</b></summary>
 <br />
 
-**Product:** strategy · 0→1 development · roadmapping · discovery · customer research · prioritization · OKRs · product analytics · experimentation · GTM
+**Leadership:** cross-functional coordination · stakeholder alignment · portfolio governance · operating mechanisms · vendor management
 
-**Program:** portfolio coordination · dependency and risk tracking · release sequencing · UAT and go-live readiness · stakeholder management · Agile/Scrum
+**Program management:** roadmaps · dependency and risk management · UAT and go-live · SLA triage · Agile
 
-**AI & data:** LLMs · RAG · AI agents · MCP · prompt engineering · AI evals · hybrid retrieval · Python · SQL · pgvector/PostgreSQL · data quality · human-in-the-loop
+**Technical:** AWS · SAP S/4HANA · Salesforce · MuleSoft · REST APIs · LLMs · RAG · MCP · Jira
 
-**Platforms & tools:** REST APIs · OAuth 2.0 · AWS · Supabase · FastAPI · Salesforce · Jira · Power BI · Figma · Claude API · SAP S/4HANA
+**Domain:** payments · AML/KYC · ISO 20022/SWIFT · accounts payable · public sector · enterprise AI
 
 </details>
 
-**Certifications:** Certified Scrum Product Owner (CSPO) · Certified ScrumMaster (CSM) · Advanced Google Analytics · Product Analytics
+**Certification:** Certified ScrumMaster (CSM)
 
 ## Education
 
 | Degree | School | Year |
 |---|---|---|
 | M.S., Information Technology Management | Oakland University, Michigan | 2023 |
-| B.E., Computer Science | RGPV, Bhopal | 2017 |
+| B.E., Computer Science | Rajiv Gandhi Technical University, India | 2017 |
 
 <details>
 <summary><b>GitHub activity</b></summary>
