@@ -1,66 +1,63 @@
-<!-- Profile README for github.com/shubhamshrivastava11 · last updated Oct 2026 -->
+<!-- Profile README for github.com/shubhamshrivastava11 · last updated Dec 2026 -->
 
 <div align="center">
 
 <h1>Shubham Shrivastava</h1>
 
-<p><b>Senior Product Manager · Enterprise AI & Platforms</b><br />
+<p><b>Product & Program Leader · Enterprise AI, Payments & Platforms</b><br />
 <sub>Johnson & Johnson · Founder, Locus AI</sub></p>
-
-<a href="https://github.com/shubhamshrivastava11">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=7C6CF0&center=true&vCenter=true&width=620&lines=Building+Locus+AI%3A+memory+for+AI+agents;LLMs+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+AI+agents;Enterprise+AI+at+Johnson+%26+Johnson;0%E2%86%921+products+in+FinTech%2C+MedTech%2C+GovTech" alt="Building Locus AI; LLMs, RAG, MCP, AI agents; Enterprise AI at Johnson & Johnson; 0 to 1 products in FinTech, MedTech, GovTech" />
-</a>
-
-<br />
 
 <a href="https://linkedin.com/in/shubhamshrivastava11"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="24" /></a>&nbsp;
 <a href="https://shubham-portfolio-flax.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6D5AE6?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" height="24" /></a>
 
-**[About](#about)** · **[Now](#now)** · **[Impact](#impact)** · **[Experience](#experience)** · **[Projects](#projects)** · **[Skills](#skills)** · **[Education](#education)**
+**[What I lead](#what-i-lead)** · **[Outcomes](#outcomes)** · **[Experience](#experience)** · **[Ventures](#ventures)** · **[Skills](#skills)** · **[Education](#education)**
 
 </div>
 
 ---
 
-## About
+I lead product and program delivery for enterprise AI, payments and platform modernization, mostly in regulated environments: healthcare, banking and government.
 
-Product manager with 8+ years across enterprise platforms, AI products and 0→1 builds in healthcare, financial services, government and commerce. I own products from discovery and roadmap through launch and adoption, and I work hands-on with LLMs, RAG, AI agents, APIs and data platforms.
+At **Johnson & Johnson** I work across 20+ initiatives in a $75M+ portfolio, with teams in four regions. Over 8+ years I've owned products from discovery through adoption and run the programs that got them live. I'm also building **[Locus AI](#locus-ai)**, an organizational memory layer that people and AI agents check before they act.
 
-At **Johnson & Johnson** I lead enterprise AI and payments initiatives across a $75M+ portfolio. Outside work I'm building **[Locus AI](#locus-ai)**, an organizational memory layer that people and AI agents query before they act.
+## What I lead
 
-## Now
-
-| Focus | Detail |
+| Area | Scope |
 |---|---|
-| **Role** | Product Manager II, Enterprise AI & Platforms, Johnson & Johnson |
-| **Building** | Locus AI: multi-agent orchestration on shared, permission-aware memory |
-| **Research** | Decision-centric memory for AI agents (paper in progress) |
-| **Open to** | Design partners for Locus AI and builders working on agent memory |
+| **Portfolio and program delivery** | 20+ AI, payments, data and transformation initiatives; dependency, risk and scope tracking for leadership |
+| **Enterprise AI** | LLM and RAG products taken into production workflows, with guardrails, evals and human review |
+| **Platform modernization** | Roadmap, migration sequencing and rollout for SAP S/4HANA to AWS across five regions |
+| **Regulated launches** | AML/KYC, ISO 20022 and statewide financial aid, including UAT, go-live readiness and regulatory deadlines |
 
-## Impact
+## Outcomes
 
-<div align="center">
-
-| | | |
-|:---:|:---:|:---:|
-| **$2.4M+**<br /><sub>annual savings, SAP S/4HANA → AWS across 5 regions</sub> | **400+ hrs/month**<br /><sub>analyst time reclaimed by LLM/RAG invoice automation</sub> | **~12% → <2%**<br /><sub>invoice-extraction error rate with guardrails + HITL</sub> |
-| **~85% → ~97%**<br /><sub>regulatory filing success on $50M+ transaction volume</sub> | **~41% → ~74%**<br /><sub>D2C onboarding conversion across 5 A/B tests</sub> | **75K+ installs**<br /><sub>6-month retention ~46% → ~61%</sub> |
-
-</div>
+| Result | What changed | Where |
+|---|---|---|
+| **$2.4M+ saved a year** | Moved SAP S/4HANA to AWS across five regions | Johnson & Johnson |
+| **400+ analyst hours back a month** | Automated invoice processing with LLM and RAG workflows | Johnson & Johnson |
+| **~12% to under 2% errors** | Added guardrails and human review to invoice extraction | Johnson & Johnson |
+| **~85% to ~97% filing success** | Launched a compliance engine covering $50M+ in transaction volume | Cygnus Compliance |
+| **~41% to ~74% onboarding conversion** | Ran funnel analysis and five A/B tests on a D2C app with 75K+ installs | Digital iTechnology |
+| **~46% to ~61% six-month retention** | Reworked activation, lifecycle and usability | Digital iTechnology |
 
 ## Experience
 
 <details open>
-<summary><b>Johnson & Johnson</b> · Product Manager II · New Jersey · <i>Oct 2025 – Present</i></summary>
+<summary><b>Johnson & Johnson</b> · Product Manager II, Enterprise AI & Platforms · New Jersey · <i>Oct 2025 – Present</i></summary>
 <br />
 
-Product direction and delivery across 20+ enterprise AI, payments, data and transformation initiatives in a $75M+ GTS/GFS portfolio, with teams in North America, South America, Asia Pacific and EMEA.
+Product direction and delivery across 20+ initiatives in a $75M+ GTS/GFS portfolio, with teams in North America, South America, Asia Pacific and EMEA.
 
-- **JAIDA enterprise AI / invoice automation:** led product work across LLM, RAG and NLP workflows. Reclaimed 400+ analyst hours a month and cut invoice-extraction errors from ~12% to under 2% with guardrails and human-in-the-loop checks.
-- **Global SAP S/4HANA → AWS modernization:** roadmap, migration sequencing and rollout across five regions, delivering $2.4M+ in annual savings.
-- **IRIS MedTech data platform:** vision, OKRs, discovery and supplier journeys; reduced supplier-onboarding friction by ~25%.
-- **Payments & platform portfolio:** coordinated GFS, AP, eMarketplace, data and integration workstreams, with dependency, risk and scope tracking for leadership.
-- **Operational intelligence:** Python and Power BI reporting on SAP/AP workflows to surface stuck invoices and exception patterns.
+**Program leadership**
+
+- **SAP S/4HANA to AWS modernization:** own the roadmap, migration sequencing and rollout across five regions, delivering $2.4M+ in annual savings.
+- **Payments and platform portfolio:** coordinate GFS, AP, eMarketplace, data and integration workstreams, and give leadership one view of dependencies, risk and scope.
+
+**Product leadership**
+
+- **Invoice automation:** led product work across LLM, RAG and NLP workflows. Reclaimed 400+ analyst hours a month and cut extraction errors from ~12% to under 2%.
+- **MedTech data platform:** set the vision and OKRs, ran discovery and redesigned supplier journeys, reducing onboarding friction by ~25%.
+- **Operational intelligence:** built Python and Power BI reporting on SAP/AP workflows to surface stuck invoices and exception patterns.
 
 </details>
 
@@ -68,13 +65,13 @@ Product direction and delivery across 20+ enterprise AI, payments, data and tran
 <summary><b>Locus AI</b> · Founder · New York · <i>May 2026 – Present</i></summary>
 <br />
 
-Building an MCP-native organizational-memory layer with 20+ workplace connectors. It keeps decisions, rationale, ownership and source evidence so people and AI agents get grounded context with the right permissions.
+An MCP-native organizational memory layer with 20+ workplace connectors. It keeps decisions, rationale, ownership and source evidence, scoped to what each person or agent is allowed to see.
 
-- Lead vision, roadmap, discovery and GTM with a distributed 15+ person team. 30+ customer interviews, 40+ users in controlled adoption, B2B pilots in progress.
-- Defined the ingestion approach: common event model, deduplication, raw-event storage, queues/workers and source deep links.
-- Led multi-level org hierarchy and RBAC, scoping memory by organization, team, project, user and agent.
-- Shaped the AI and memory architecture on Claude, hybrid RAG and pgvector/PostgreSQL over MCP, with citations, evals and hallucination guardrails.
-- Designed a multi-agent architecture (master PM agent plus developer, tester, data and ML agents) on LangGraph, with human approval gates, provenance and decision-conflict checks.
+- Set the vision, roadmap and go-to-market, and led a distributed 15+ person team through the build.
+- Ran discovery with 30+ customer interviews and a 40+ user pilot cohort. B2B pilots are in progress.
+- Led the access model: memory scoped by organization, team, project, user and agent.
+- Shaped the AI architecture on Claude, including citations, evals and hallucination guardrails.
+- Designed how multiple agents share that memory, with human approval before a decision is recorded.
 
 </details>
 
@@ -82,22 +79,22 @@ Building an MCP-native organizational-memory layer with 20+ workplace connectors
 <summary><b>Deloitte</b> · Product Manager (Contract) · Remote · <i>Apr 2025 – Oct 2025</i></summary>
 <br />
 
-Led delivery of the MSDE Scholarship Portal, a statewide compliance and financial-aid platform used by 15+ public-sector agencies.
+Led delivery of the Maryland State Department of Education (MSDE) Scholarship Portal, a statewide compliance and financial-aid platform used by 15+ public-sector agencies.
 
-- Ran UAT and go-live readiness across 6 modules and worked through 50+ priority defects before launch.
-- Reworked a 1,200+ item backlog with AI-assisted clustering, removing roughly a third as duplicates.
+- Ran UAT and go-live readiness across six modules and worked through 50+ priority defects before launch.
 - Introduced severity-based SLA triage, cutting resolution time for high-severity issues by more than half.
+- Reworked a 1,200+ item backlog with AI-assisted clustering, removing roughly a third as duplicates.
 
 </details>
 
 <details>
-<summary><b>Cygnus Compliance</b> · Product Manager · New York · <i>Jan 2025 – Mar 2025</i></summary>
+<summary><b>Cygnus Compliance</b> · Product Manager (Contract) · New York · <i>Jan 2025 – Mar 2025</i></summary>
 <br />
 
-Delivered a 0→1 AML/KYC compliance platform for a Tier-1 global bank's US correspondent-banking operation within an 8-week regulatory deadline.
+Delivered a 0→1 AML/KYC compliance platform for a Tier-1 global bank's US correspondent-banking operation within an eight-week regulatory deadline.
 
-- Launched a compliance engine covering ISO 20022, KYC/AML screening, sanctions monitoring and reporting; filing success rose from ~85% to ~97% across $50M+ in volume.
-- Led SWIFT MT-to-MX / ISO 20022 migration requirements and release sequencing.
+- Launched a compliance engine covering ISO 20022, KYC/AML screening, sanctions monitoring and reporting. Filing success rose from ~85% to ~97% across $50M+ in volume.
+- Led requirements and release sequencing for the SWIFT MT-to-MX (ISO 20022) migration.
 - Partnered on Python-based AML classification and PII anonymization to reduce false-positive review effort.
 
 </details>
@@ -106,8 +103,8 @@ Delivered a 0→1 AML/KYC compliance platform for a Tier-1 global bank's US corr
 <summary><b>Digital iTechnology</b> · Product Manager (Contract) · Austin, TX · <i>Mar 2024 – Dec 2024</i></summary>
 <br />
 
-- Helped scale a D2C mobile platform to 75K+ installs; funnel analysis and 5 A/B tests at 95% confidence lifted onboarding conversion from ~41% to ~74%.
-- Improved 6-month retention from ~46% to ~61% through activation, lifecycle and usability changes.
+- Helped scale a D2C mobile platform to 75K+ installs. Funnel analysis and five A/B tests at 95% confidence lifted onboarding conversion from ~41% to ~74%.
+- Improved six-month retention from ~46% to ~61% through activation, lifecycle and usability changes.
 
 </details>
 
@@ -116,74 +113,46 @@ Delivered a 0→1 AML/KYC compliance platform for a Tier-1 global bank's US corr
 <br />
 
 - **Openlogix (a K2 Company), PM Intern, 2023:** 0→1 digital-banking and robo-advisory MVP supporting $2.5M in managed assets.
-- **Oakland University, Product Manager, 2022–2023:** FERPA-compliant financial-aid self-service portal; self-service adoption up ~45%.
-- **Worldsoft Technologies, Product Manager, 2018–2021:** KYC/onboarding, payment-gateway and REST API requirements for a 30K+ customer digital-banking platform; merchant integrations contributed to an ~18% increase in merchant revenue.
+- **Oakland University, Product Manager, 2022–2023:** FERPA-compliant financial-aid self-service portal. Self-service adoption rose ~45%.
+- **Worldsoft Technologies, Product Manager, 2018–2021:** KYC/onboarding, payment-gateway and REST API requirements for a digital-banking platform with 30K+ customers. Merchant integrations contributed to an ~18% increase in merchant revenue.
 
 </details>
 
-## Projects
+## Ventures
 
 ### Locus AI
 
 > LLMs reason, RAG retrieves, agents execute. **Locus AI remembers.**
 
-Decisions get made in Slack threads, tickets and docs, then lost. Locus AI captures them as structured records and serves them to people and agents through MCP, so an agent checks what the team already decided before it acts. 2nd place, AI PM Accelerator Cohort 9.
+Teams make decisions in Slack threads, tickets and docs, then lose them. Locus AI captures those decisions as structured records, so an agent or a new teammate can check what was already decided, by whom and why.
+
+2nd place, AI PM Accelerator Cohort 9 · [locusaiapp.com](https://locusaiapp.com) · Looking for design partners running AI agents in production
 
 ```mermaid
 flowchart LR
-    A[Slack · Gmail · Jira<br/>Notion · Confluence · 20+ connectors] --> B[Haiku triage]
-    B --> C[Sonnet extraction<br/>decision records]
-    C --> D[(Postgres + pgvector<br/>RBAC-scoped memory)]
-    D --> E[Hybrid retrieval<br/>vector + BM25 + recency]
-    E --> F{{MCP server}}
-    F --> G[AI agents]
-    F --> H[People: Decision Radar,<br/>Context Search]
-    G -- log_decision<br/>as proposed --> I[Human approval]
-    I --> D
+    A[Workplace tools<br/>Slack · Gmail · Jira · Notion] --> B[Decisions captured<br/>with source and owner]
+    B --> C[(Permission-aware<br/>memory)]
+    C --> D[People]
+    C --> E[AI agents]
+    E -- propose a decision --> F[Human approval]
+    F --> C
 ```
 
-### More builds
+### Also building
 
-| Project | What it does | Status |
+| Product | What it does | Status |
 |---|---|---|
-| **[HeyFurnish](https://heyfurnish.com)** | AI home styling with one budget across every room and neutral, cross-retailer shopping | Live |
-| **[AI Job Copilot](https://job-copilot-tau.vercel.app)** | Finds roles, scores fit and tailors application material | Live, in daily use |
+| **[HeyFurnish](https://heyfurnish.com)** | AI home styling with one budget across every room and shopping across retailers | Live |
+| **[AI Job Copilot](https://job-copilot-tau.vercel.app)** | Finds roles, scores fit and tailors application material | Live |
 
 ## Skills
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/LLMs-6D5AE6?style=flat-square" alt="LLMs" />
-<img src="https://img.shields.io/badge/RAG-6D5AE6?style=flat-square" alt="RAG" />
-<img src="https://img.shields.io/badge/AI_Agents-6D5AE6?style=flat-square" alt="AI Agents" />
-<img src="https://img.shields.io/badge/MCP-6D5AE6?style=flat-square" alt="MCP" />
-<img src="https://img.shields.io/badge/AI_Evals-6D5AE6?style=flat-square" alt="AI Evals" />
-<img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-<img src="https://img.shields.io/badge/SAP_S%2F4HANA-0FAAFF?style=flat-square&logo=sap&logoColor=white" alt="SAP S/4HANA" />
-<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
-
-</div>
-
-<details>
-<summary><b>Full skill list</b></summary>
-<br />
-
-**Product:** strategy · 0→1 development · roadmapping · discovery · customer research · prioritization · OKRs · product analytics · experimentation · GTM · stakeholder management · Agile/Scrum
-
-**AI & data:** LLMs · RAG · AI agents · MCP · prompt engineering · AI evals · hybrid retrieval · Python · SQL · pgvector/PostgreSQL · data quality · human-in-the-loop
-
-**Platforms & tools:** REST APIs · OAuth 2.0 · AWS · Supabase · FastAPI · Salesforce · Jira · Power BI · Figma · Claude API · SAP S/4HANA
-
-</details>
+| | |
+|---|---|
+| **Product** | Strategy · 0→1 development · roadmapping · discovery · OKRs · experimentation · product analytics · GTM |
+| **Program** | Portfolio coordination · dependency and risk tracking · release sequencing · UAT and go-live readiness · stakeholder management · Agile/Scrum |
+| **AI and data** | LLMs · RAG · AI agents · MCP · AI evals · human-in-the-loop · Python · SQL · PostgreSQL/pgvector |
+| **Platforms** | SAP S/4HANA · AWS · Salesforce · REST APIs · OAuth 2.0 · Power BI · Jira · Figma · Claude API · FastAPI · Supabase |
 
 **Certifications:** Certified Scrum Product Owner (CSPO) · Certified ScrumMaster (CSM) · Advanced Google Analytics · Product Analytics
 
@@ -194,30 +163,10 @@ flowchart LR
 | M.S., Information Technology Management | Oakland University, Michigan | 2023 |
 | B.E., Computer Science | RGPV, Bhopal | 2017 |
 
-<details>
-<summary><b>GitHub activity</b></summary>
-<br />
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shubhamshrivastava11&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&title_color=8B7CF6&icon_color=8B7CF6&text_color=C9D1D9" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shubhamshrivastava11&show_icons=true&hide_border=true&count_private=true&title_color=4338CA&icon_color=4338CA" alt="GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=shubhamshrivastava11&hide_border=true&background=0D1117&ring=8B7CF6&fire=8B7CF6&currStreakLabel=8B7CF6&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" />
-  <img height="165" src="https://streak-stats.demolab.com?user=shubhamshrivastava11&hide_border=true&ring=4338CA&fire=4338CA&currStreakLabel=4338CA" alt="GitHub streak" />
-</picture>
-
-</div>
-
-</details>
-
 ---
 
 <div align="center">
 
-<sub>Always happy to talk with teams running AI agents in production. The fastest way to reach me is <a href="https://linkedin.com/in/shubhamshrivastava11">LinkedIn</a>.</sub>
-
+<sub>The fastest way to reach me is <a href="https://linkedin.com/in/shubhamshrivastava11">LinkedIn</a>.</sub>
 
 </div>
