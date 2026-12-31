@@ -4,19 +4,20 @@
 
 <h1>Shubham Shrivastava</h1>
 
-<p><b>Technical Program & Product Leader · Enterprise AI, Payments & Cloud Platforms</b><br />
-<sub>Johnson & Johnson</sub></p>
+<p><b>AI Product Manager and Program Lead</b><br />
+<sub>Johnson & Johnson · Co-founder, Locus AI</sub></p>
 
-<a href="https://github.com/shubhamshrivastava11">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=7C6CF0&center=true&vCenter=true&width=620&lines=Technical+programs+from+inception+to+go-live;Cloud+migration+%C2%B7+Enterprise+AI+%C2%B7+Payments;%242.4M%2B+saved+on+SAP+to+AWS;Portfolio+governance+across+a+%2475M%2B+portfolio" alt="Technical programs from inception to go-live; cloud migration, enterprise AI, payments; $2.4M+ saved on SAP to AWS; portfolio governance across a $75M+ portfolio" />
+<a href="https://shubham-portfolio-flax.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=7C6CF0&center=true&vCenter=true&width=620&lines=AI+for+work+where+a+wrong+answer+costs+real+money;Enterprise+AI+%C2%B7+Payments+%C2%B7+Compliance;%242.4M%2B+saved+a+year+on+an+AI+invoice+program" alt="AI for work where a wrong answer costs real money; enterprise AI, payments and compliance; $2.4M+ saved a year on an AI invoice program" />
 </a>
 
 <br />
 
+<a href="https://shubham-portfolio-flax.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6D5AE6?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" height="24" /></a>&nbsp;
 <a href="https://linkedin.com/in/shubhamshrivastava11"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="24" /></a>&nbsp;
-<a href="https://shubham-portfolio-flax.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6D5AE6?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" height="24" /></a>
+<a href="https://locusaiapp.com"><img src="https://img.shields.io/badge/Locus_AI-0F1A2E?style=flat-square" alt="Locus AI" height="24" /></a>
 
-**[About](#about)** · **[Now](#now)** · **[Impact](#impact)** · **[Experience](#experience)** · **[Projects](#projects)** · **[Skills](#skills)** · **[Education](#education)**
+**[About](#about)** · **[Impact](#impact)** · **[Work](#selected-work)** · **[How I work](#how-i-work)** · **[Experience](#experience)** · **[Skills](#skills)** · **[Education](#education)**
 
 </div>
 
@@ -24,92 +25,38 @@
 
 ## About
 
-Technical program leader with 7 years across program, product and software delivery in payments, compliance and enterprise AI. I take programs from inception to go-live across engineering, operations and business teams in four regions.
+I build AI for work where a wrong answer costs real money.
 
-My work covers cloud migrations, AI automation, 0→1 platform builds, regulatory compliance, payment-message migrations and public-sector go-lives. I started as a software developer, so I'm comfortable in the detail on APIs and data.
+I lead an AI invoice program at Johnson & Johnson across four regions, and I co-founded Locus AI. Before that, I launched an anti-money-laundering platform for a global bank in 8 weeks.
 
-## Now
-
-| Focus | Detail |
-|---|---|
-| **Role** | Technical program management, AI & Platforms, Johnson & Johnson |
-| **Leading** | AI, payments, data and modernization initiatives in a $75M+ global portfolio |
-| **Governance** | Portfolio governance with Senior Directors and Senior Managers |
-| **Happy to talk about** | Cloud migrations, taking enterprise AI into production, and program governance |
+I started as a developer building payment integrations, then moved into program and product management. Outside of work, I advise product managers as they build and launch products from scratch.
 
 ## Impact
 
 <div align="center">
 
-| | | |
-|:---:|:---:|:---:|
-| **$2.4M+**<br /><sub>annual savings from moving SAP to AWS across 5 teams</sub> | **$75M+**<br /><sub>global AI, payments, data and modernization portfolio</sub> | **400+ hrs/month**<br /><sub>analyst time reclaimed with AI invoice automation</sub> |
-| **4 → 1.6 days**<br /><sub>to resolve high-severity issues, with SLA triage</sub> | **~85% → ~97%**<br /><sub>regulatory filing success, launched in 8 weeks</sub> | **~41% → ~74%**<br /><sub>onboarding conversion through structured experiments</sub> |
+| | |
+|:---:|:---:|
+| **$2.4M+**<br /><sub>saved a year, AI invoice program</sub> | **8 weeks**<br /><sub>to launch a bank compliance platform</sub> |
+| **~41% → ~74%**<br /><sub>onboarding completion, mobile app</sub> | **40+**<br /><sub>users have joined the Locus AI pilot</sub> |
 
 </div>
 
-## Experience
-
-<details open>
-<summary><b>Johnson & Johnson</b> · Technical Program Manager, AI & Platforms (Product Manager II) · New Jersey · <i>Oct 2025 – Present</i></summary>
-<br />
-
-- **Portfolio:** own the roadmap and delivery of AI, payments, data and modernization initiatives in a $75M+ global portfolio, driving portfolio governance with Senior Directors and Senior Managers.
-- **SAP-to-AWS modernization:** directed the move to API-driven payment services across 5 teams, phasing the rollout by region to cut migration risk and delivering $2.4M+ in annual savings.
-- **AI invoice automation:** led an LLM, RAG and human-in-the-loop program from technical requirements to production across regions, reclaiming 400+ analyst hours a month.
-
-</details>
-
-<details>
-<summary><b>Deloitte</b> · Program / Product Manager (Contract) · Remote · <i>Apr 2025 – Oct 2025</i></summary>
-<br />
-
-- Led a 25-person team through UAT and go-live of the Maryland State Department of Education's scholarship portal.
-- Cut high-severity resolution time from 4 days to 1.6 days with severity-based SLA triage.
-- Cleaned up the delivery backlog with AI-assisted clustering, removing duplicate work to speed up delivery.
-
-</details>
-
-<details>
-<summary><b>Cygnus Compliance</b> · Program / Product Manager (Contract) · New York · <i>Jan 2025 – Mar 2025</i></summary>
-<br />
-
-- Launched a 0→1 AML/KYC platform for a global bank's US operations in 8 weeks, raising regulatory filing success from ~85% to ~97%.
-- Led SWIFT MT-to-MX (ISO 20022) migration planning with data engineering, including PII masking.
-
-</details>
-
-<details>
-<summary><b>Digital iTechnology</b> · Program / Product Manager (Contract) · Austin, TX · <i>Mar 2024 – Dec 2024</i></summary>
-<br />
-
-- Lifted onboarding conversion from ~41% to ~74% on a D2C app with 75K+ installs, through a structured experimentation program.
-
-</details>
-
-<details>
-<summary><b>Earlier roles</b> · Openlogix · Worldsoft Technologies · <i>2018 – 2023</i></summary>
-<br />
-
-- **Openlogix (a K2 Company), Program / Product Management Intern, 2023:** built Salesforce and MuleSoft integration workflows and supported the launch of a 0→1 digital-banking MVP.
-- **Worldsoft Technologies, Software Developer, then Program / Product Manager, 2018–2021:** built REST API and payment-gateway integrations, then moved into delivery for KYC/onboarding releases. Managed third-party vendors on scope, timelines and releases, and streamlined merchant workflows, contributing to ~18% merchant revenue growth.
-
-</details>
-
-## Projects
+## Selected work
 
 ### Locus AI
 
-**Program / Product Lead**
+**Co-founder** · In pilot · [Live site](https://locusaiapp.com) · [Case study](https://shubham-portfolio-flax.vercel.app/case/locus) · [Podcast](https://youtu.be/5cH0DbuJQbs)
 
 > LLMs reason, RAG retrieves, agents execute. **Locus AI remembers.**
 
-Teams make decisions in Slack threads, tickets and docs, then lose them. Locus AI captures those decisions as structured records, so an agent or a new teammate can check what was already decided, by whom and why.
+Teams make decisions in Slack threads, tickets and docs, then lose track of them. Locus AI keeps a record of what was decided, who owns it and why, so people and AI agents can check before they act.
 
-2nd place, AI PM Accelerator Cohort 9 · [locusaiapp.com](https://locusaiapp.com)
-
-- Led engineering, AI/data and UI/UX workstreams for a decision-memory platform piloted with 40+ users.
-- Shipped workplace integrations, core platform capabilities and Decision Guard, a pre-action check for AI agents.
+- I lead product vision, customer research, scope and go-to-market with a distributed team of 15+, and built some of the front-end and back-end modules.
+- We ran 25 customer interviews before choosing what to build first.
+- The pilot connects to ten workplace tools, and 40+ users have joined.
+- Decision Guard, a check that AI agents run before they act, is in early access.
+- 2nd place, AI PM Accelerator Cohort 9.
 
 ```mermaid
 flowchart LR
@@ -117,61 +64,61 @@ flowchart LR
     B --> C[(Permission-aware<br/>memory)]
     C --> D[People]
     C --> E[AI agents]
-    E -- propose a decision --> F[Human approval]
-    F --> C
 ```
 
-### More builds
+### More case studies
 
-| Project | What it does | Status |
+| Project | What I did | Result |
 |---|---|---|
-| **[HeyFurnish](https://heyfurnish.com)** | AI home styling with one budget across every room and shopping across retailers | Live |
-| **[AI Job Copilot](https://job-copilot-tau.vercel.app)** | Finds roles, scores fit and tailors application material | Live |
+| **[AI invoice program](https://shubham-portfolio-flax.vercel.app/case/jj-ai-invoice)**<br />Johnson & Johnson | Led an LLM and RAG invoice product with human review, during a move from SAP to AWS | $2.4M+ saved a year. Extraction errors from ~12% to under 2% |
+| **[Anti-money-laundering platform](https://shubham-portfolio-flax.vercel.app/case/cygnus-aml)**<br />Global bank | Took it from discovery to production under a regulatory deadline | Live in 8 weeks. Filing success from ~85% to ~97% |
+| **[Scholarship portal](https://shubham-portfolio-flax.vercel.app/case/deloitte-compliance)**<br />Deloitte, for the State of Maryland | Led a 25-person team through testing and go-live | High-severity fixes from 4 days to 1.6 |
+| **[Consumer mobile app](https://shubham-portfolio-flax.vercel.app/case/digital-i-mobile)**<br />Digital iTechnology | Found the onboarding drop-off and ran five A/B tests | Completion from ~41% to ~74%. 75K+ installs |
+
+### Side projects
+
+| Project | What it does |
+|---|---|
+| **[HeyFurnish](https://heyfurnish.com)** | AI home styling with one budget across every room and shopping across retailers |
+| **[AI Job Co-pilot](https://job-copilot-tau.vercel.app)** | Scores job fit and tailors application material |
+
+## How I work
+
+- **Decide what the AI should not do.** On the invoice program, anything the AI isn't confident about goes to a person.
+- **Cut scope before cutting quality.** On the bank platform, we agreed in writing what would wait for the second release.
+- **Roll out in phases.** The AWS move started with the smallest region before the others.
+
+## Experience
+
+| Role | Company | Dates |
+|---|---|---|
+| Co-founder | Locus AI | 2026 – Present |
+| Product & Program Lead | HeyFurnish | May 2026 – Present |
+| Product & Program Manager II | Johnson & Johnson | Oct 2025 – Present |
+| Product & Program Manager (Contract) | Deloitte | Apr 2025 – Oct 2025 |
+| Product & Program Manager (Contract) | Cygnus Compliance | Jan 2025 – Mar 2025 |
+| Product & Program Manager (Contract) | Digital iTechnology | Mar 2024 – Dec 2024 |
+| Product & Program Management Intern | Openlogix | Jun 2023 – Sep 2023 |
+| Software Developer, then Product & Program Manager | Worldsoft Technologies | Jan 2018 – Nov 2021 |
 
 ## Skills
 
-<div align="center">
+**Product:** strategy · 0→1 products · discovery · customer research · prioritization · roadmaps · A/B testing · go-to-market
 
-<img src="https://img.shields.io/badge/Program_Delivery-4338CA?style=flat-square" alt="Program Delivery" />
-<img src="https://img.shields.io/badge/Portfolio_Governance-4338CA?style=flat-square" alt="Portfolio Governance" />
-<img src="https://img.shields.io/badge/Dependencies_%26_Risk-4338CA?style=flat-square" alt="Dependencies & Risk" />
-<img src="https://img.shields.io/badge/UAT_%26_Go--live-4338CA?style=flat-square" alt="UAT & Go-live" />
-<img src="https://img.shields.io/badge/Vendor_Management-4338CA?style=flat-square" alt="Vendor Management" />
-<img src="https://img.shields.io/badge/LLMs-6D5AE6?style=flat-square" alt="LLMs" />
-<img src="https://img.shields.io/badge/RAG-6D5AE6?style=flat-square" alt="RAG" />
-<img src="https://img.shields.io/badge/MCP-6D5AE6?style=flat-square" alt="MCP" />
-<img src="https://img.shields.io/badge/REST_APIs-6D5AE6?style=flat-square" alt="REST APIs" />
-<img src="https://img.shields.io/badge/ISO_20022-6D5AE6?style=flat-square" alt="ISO 20022" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-<img src="https://img.shields.io/badge/SAP_S%2F4HANA-0FAAFF?style=flat-square&logo=sap&logoColor=white" alt="SAP S/4HANA" />
-<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce" />
-<img src="https://img.shields.io/badge/MuleSoft-00A0DF?style=flat-square&logo=mulesoft&logoColor=white" alt="MuleSoft" />
-<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+**Program:** cross-functional delivery · portfolio governance · risk and dependency management · UAT and release management · Agile/Scrum
 
-</div>
+**AI and data:** LLMs · RAG · MCP · AI evals · guardrails · Python · SQL · Power BI
 
-<details>
-<summary><b>Full skill list</b></summary>
-<br />
+**Platforms and domains:** AWS · SAP S/4HANA · REST APIs · payments · AML/KYC · ISO 20022
 
-**Leadership:** cross-functional coordination · stakeholder alignment · portfolio governance · operating mechanisms · vendor management
-
-**Program management:** roadmaps · dependency and risk management · UAT and go-live · SLA triage · Agile
-
-**Technical:** AWS · SAP S/4HANA · Salesforce · MuleSoft · REST APIs · LLMs · RAG · MCP · Jira
-
-**Domain:** payments · AML/KYC · ISO 20022/SWIFT · accounts payable · public sector · enterprise AI
-
-</details>
-
-**Certification:** Certified ScrumMaster (CSM)
+**Certifications:** Certified Scrum Product Owner (CSPO) · Certified ScrumMaster (CSM) · AI For Everyone
 
 ## Education
 
 | Degree | School | Year |
 |---|---|---|
 | M.S., Information Technology Management | Oakland University, Michigan | 2023 |
-| B.E., Computer Science | Rajiv Gandhi Technical University, India | 2017 |
+| B.E., Computer Science | Rajiv Gandhi Proudyogiki Vishwavidyalaya, India | 2017 |
 
 <details>
 <summary><b>GitHub activity</b></summary>
